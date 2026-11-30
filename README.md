@@ -109,6 +109,7 @@ An LLM gateway sits between applications and model providers, giving them one AP
 - [F5 AI Gateway](https://www.f5.com/products/ai-gateway) - F5 product that inspects, secures and routes traffic between apps and LLMs.
 - [LangDB](https://www.langdb.ai) - Hosted AI gateway built in Rust, with LLM usage analytics and agent tracing.
 - [Netlify AI Gateway](https://www.netlify.com/platform/ai-gateway/) - Netlify feature that gives apps model access with no provider keys, plus rate limits.
+- [OpenCheap](https://opencheap.si) - Hosted router that sends each request to the cheapest healthy provider of the named model.
 - [OpenRouter](https://openrouter.ai) - One API and bill for hundreds of models with provider routing and fallback.
 - [Orq.ai AI Gateway](https://orq.ai/platform/ai-gateway) - Gateway in the Orq.ai platform with routing, fallbacks, caching and budgets.
 - [Pydantic AI Gateway](https://pydantic.dev/ai-gateway) - Pydantic's gateway with one key for major model providers, spend limits and tracing.
