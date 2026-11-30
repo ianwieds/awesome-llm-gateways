@@ -103,6 +103,7 @@ An LLM gateway sits between applications and model providers, giving them one AP
 
 ### Managed services
 
+- [Beiluo API](https://beiluoxi.xyz/help/_full.html) - Hosted gateway for model groups with OpenAI-compatible and Anthropic Messages endpoints.
 - [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) - Cloudflare service that adds caching, rate limits, retries and analytics to LLM calls.
 - [cortecs](https://cortecs.ai) - EU-based LLM router with one OpenAI- and Anthropic-compatible API across providers.
 - [Eden AI](https://www.edenai.co) - One API across many AI providers with model routing and fallback.
