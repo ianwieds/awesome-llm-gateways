@@ -54,6 +54,7 @@ An LLM gateway sits between applications and model providers, giving them one AP
 - [LM-Proxy](https://github.com/Nayjest/lm-proxy) - Small Python proxy with an OpenAI-format endpoint, virtual keys and model-pattern routing.
 - [Manifest](https://github.com/mnfst/llm-gateway) - Gateway that sends each agent query to a fitting model, with spend limits and fallbacks.
 - [Nexus](https://github.com/Nexus-Router/nexus) - Router that joins LLM providers and MCP servers behind one governed endpoint.
+- [Noveum AI Gateway](https://github.com/Noveum/ai-gateway) - Rust gateway with an OpenAI-compatible API, per-request cost accounting and policy limits.
 - [OmniRoute](https://github.com/diegosouzapw/OmniRoute) - Local or hosted gateway with fallback across hundreds of providers and coding tools.
 - [OpenZiti LLM Gateway](https://github.com/openziti/llm-gateway) - Zero trust gateway with semantic routing across hosted and private model backends.
 - [Otari](https://github.com/mozilla-ai/otari) - Mozilla.ai gateway with one OpenAI-compatible endpoint, virtual keys and budgets.
