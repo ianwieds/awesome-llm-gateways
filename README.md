@@ -116,6 +116,7 @@ An LLM gateway sits between applications and model providers, giving them one AP
 - [Respan](https://www.respan.ai) - LLM platform, formerly Keywords AI, with a unified gateway, tracing and evals.
 - [TrueFoundry AI Gateway](https://www.truefoundry.com/ai-gateway) - Enterprise gateway with model access control, rate limits, budgets and observability.
 - [Vercel AI Gateway](https://vercel.com/docs/ai-gateway) - Vercel service with one endpoint for many models, budgets, fallbacks and usage monitoring.
+- [Vitrie](https://vitrie.com.tr) - Hosted API with OpenAI- and Anthropic-compatible endpoints, one key and pay-as-you-go billing.
 - [Zuplo AI Gateway](https://zuplo.com/ai-gateway) - API gateway feature that routes LLM calls across providers with per-team spend caps.
 
 ### Cloud platform gateways
