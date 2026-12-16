@@ -213,3 +213,14 @@ Contributions are welcome. Read the [contribution guidelines](contributing.md) f
 
 Maintained by [Ian Wiedenman](https://github.com/ianwieds).
 <!-- /awesome:footer -->
+
+
+## GrexLabs
+
+**Website:** [GrexLabs](https://grexlabs.in)  
+**GitHub:** [grexlabs/Grexlabs](https://github.com/grexlabs/Grexlabs)  
+**API:** https://api.grexlabs.in/v1  
+
+OpenAI-compatible LLM API gateway routing 304+ models from 25 labs through one endpoint.
+
+**Free Tier:** Unlimited | **21 free models** | No API key | No credit card
