@@ -83,6 +83,7 @@ An LLM gateway sits between applications and model providers, giving them one AP
 
 ### Key pools and API distribution
 
+- [AI Panel](https://github.com/ai-dashboad/ai-panel) - Self-hosted Go and React AI API gateway with key-pool failover, rate limits, and prepaid billing.
 - [GPT-Load](https://github.com/tbphp/gpt-load) - Gateway that pools many keys per channel with scheduling, failover and usage logs.
 - [New API](https://github.com/QuantumNous/new-api) - One API fork that converts between OpenAI, Claude and Gemini formats, with quotas and billing.
 - [One API](https://github.com/songquanpeng/one-api) - Key management and distribution system that serves many providers in OpenAI format.
