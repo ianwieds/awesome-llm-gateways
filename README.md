@@ -97,6 +97,7 @@ An LLM gateway sits between applications and model providers, giving them one AP
 - [Clipal](https://github.com/PAIArtCom/Clipal) - Small reverse proxy for Claude Code, Codex and Gemini CLI with YAML routing and failover.
 - [Misceo](https://github.com/MaySudo/Misceo) - Local Anthropic-compatible gateway with cheap-first routing and a cost dashboard.
 - [opencodex](https://github.com/lidge-jun/opencodex) - Provider proxy that lets Codex and Claude Code run on any LLM you point it at.
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 - [ThinkWatch Lite](https://github.com/ThinkWatchProject/ThinkWatch-Lite) - Desktop gateway for Claude Code, Codex and other clients that switches upstreams.
 
 ## Hosted gateways
